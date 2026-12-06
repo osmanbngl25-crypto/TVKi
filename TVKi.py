@@ -2032,7 +2032,7 @@ with tab_kio:
           response_text = completion.choices[0].message.content
         except Exception as e:
           response_text = f"Bağlantı sırasında bir hata oluştu: {e}"
-
+          
         st.markdown(response_text)
         st.session_state.kio_messages.append(
             {"role": "assistant", "content": response_text}
